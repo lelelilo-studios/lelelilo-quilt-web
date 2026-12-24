@@ -84,10 +84,10 @@
   <div class="err" id="errtext"></div>
   <a class="studio" href="https://lelelilo.com/?ref=lelelilo-quilt" target="_blank" rel="noopener">lelelilo<span>.com</span></a>
 </div>
-<script type="module" src="mobile.js?v=0e435d2"></script>
+<script type="module" src="mobile.js?v=f083e20"></script>
 <script type="module">
-  import * as sound from './sound.js?v=0e435d2';
-  const BUILD = '0e435d2';
+  import * as sound from './sound.js?v=f083e20';
+  const BUILD = 'f083e20';
   window.__lelelilo_build = BUILD;
   const $ = id => document.getElementById(id);
   const show = id => { for (const s of ['loading', 'unsupported', 'failed']) $(s).classList.toggle('hidden', s !== id); };
@@ -156,7 +156,7 @@
       }, { once: true });
       const v = `?v=${BUILD}`;
       const heard = Promise.all([fetchPart('speaker', `./pkg/speaker.wasm${v}`), fetchPart('sound', `./sound.bin${v}`)]);
-      const [{ default: init }, wasm, core] = await Promise.all([import(`./pkg/quilt.js${v}`), fetchPart('game', `./pkg/quilt_bg.wasm${v}`, 1000290), fetchPart('core', `./core.bin${v}`, 5606476)]);
+      const [{ default: init }, wasm, core] = await Promise.all([import(`./pkg/quilt.js${v}`), fetchPart('game', `./pkg/quilt_bg.wasm${v}`, 1048134), fetchPart('core', `./core.bin${v}`, 5672204)]);
       page.packs = [core];
       $('status').textContent = 'Threading the needle…';
       await init({ module_or_path: wasm });
